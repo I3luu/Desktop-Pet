@@ -1,0 +1,16 @@
+{
+  "name": "desktop-pet",
+  "version": "0.1.0",
+  "description": "A tiny pixel pet that lives on your desktop and gets hungry.",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  },
+  "dependencies": {
+    "koffi": "^2.9.0"
+  }
+}
